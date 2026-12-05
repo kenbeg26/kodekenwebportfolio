@@ -4,7 +4,7 @@
 
 A minimalist, responsive personal portfolio built with plain HTML, CSS and JavaScript (no frameworks or build tools). It showcases my full-stack (MERN) projects, my tech stack and a contact form.
 
-**Live site:** https://kenbeg26.github.io/webportfolio/
+**Live site:** https://kenbeg26.github.io/kodekenwebportfolio/
 
 <!-- Add a screenshot: ![Portfolio screenshot](screenshot.png) -->
 
